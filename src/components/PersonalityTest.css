@@ -1,0 +1,172 @@
+.personality-test-container {
+  max-width: 860px;
+  margin: 3.5rem auto;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 3.5rem 4rem;
+  box-shadow: 0 16px 40px rgba(26, 45, 92, 0.15);
+}
+
+.personality-test-container h1 {
+  font-size: 2.7rem;
+  text-align: left;
+  margin-bottom: 1.2rem;
+  color: #1a3d7c;
+}
+
+.test-intro {
+  font-size: 1.05rem;
+  color: #4c5c7d;
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+}
+
+.test-form {
+  display: grid;
+  gap: 1.8rem;
+}
+
+.question-card {
+  border: none;
+  padding: 0;
+  margin: 0;
+  background: #f7f9ff;
+  border-radius: 18px;
+  padding: 1.8rem 2rem;
+  box-shadow: inset 0 0 0 1px rgba(26, 61, 124, 0.08);
+}
+
+.question-card legend {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1f2a44;
+  margin-bottom: 1.5rem;
+}
+
+.question-dimension {
+  display: block;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #5673b0;
+  margin-bottom: 0.75rem;
+}
+
+.question-scale {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.75rem;
+}
+
+.question-scale label {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 0.85rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.question-scale input[type="radio"] {
+  accent-color: #1a3d7c;
+}
+
+.question-scale label:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(26, 61, 124, 0.12);
+}
+
+.question-scale label.selected {
+  border-color: #1a3d7c;
+  box-shadow: 0 10px 24px rgba(26, 61, 124, 0.18);
+}
+
+.question-scale label.selected span {
+  font-weight: 600;
+  color: #1a3d7c;
+}
+
+.submit-button {
+  background: linear-gradient(120deg, #1a3d7c 0%, #2855a6 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 0.9rem 2.5rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  justify-self: flex-end;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.submit-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.submit-button:not(:disabled):hover {
+  transform: translateY(-2px);
+}
+
+.form-alert {
+  background: #fff4f0;
+  color: #c24119;
+  border-left: 4px solid #ff9466;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+}
+
+.result-panel {
+  margin-top: 3rem;
+}
+
+.result-panel h2 {
+  font-size: 2rem;
+  margin-bottom: 1.25rem;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.result-card {
+  background: #f7f9ff;
+  border-radius: 14px;
+  padding: 1.4rem;
+  box-shadow: inset 0 0 0 1px rgba(26, 61, 124, 0.08);
+}
+
+.result-card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.result-next-steps ul {
+  padding-left: 1.2rem;
+  color: #4c5c7d;
+}
+
+.result-next-steps li + li {
+  margin-top: 0.6rem;
+}
+
+@media (max-width: 720px) {
+  .personality-test-container {
+    margin: 2.5rem 1.5rem;
+    padding: 2.5rem;
+  }
+
+  .question-scale {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+
+  .submit-button {
+    justify-self: stretch;
+  }
+}

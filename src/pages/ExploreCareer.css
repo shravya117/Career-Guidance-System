@@ -1,0 +1,152 @@
+.explore-page {
+  padding: 4rem 8vw;
+}
+
+.explore-hero {
+  background: linear-gradient(120deg, #1a3d7c 0%, #2855a6 65%, #4b7cea 100%);
+  color: #ffffff;
+  border-radius: 28px;
+  padding: 3.5rem 4rem;
+  display: grid;
+  gap: 2rem;
+  box-shadow: 0 20px 45px rgba(26, 61, 124, 0.25);
+}
+
+.explore-hero-text {
+  max-width: 620px;
+}
+
+.explore-hero-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1.5rem;
+}
+
+.stat-value {
+  font-size: 2.2rem;
+  font-weight: 700;
+  display: block;
+}
+
+.stat-label {
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+.explore-alert {
+  margin-top: 2rem;
+  background: #fff5e6;
+  color: #9a5a0b;
+  border-left: 4px solid #ffb347;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+}
+
+.explore-filters {
+  margin: 3rem 0 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.filter-chip {
+  background: #eef2fd;
+  color: #1a3d7c;
+  border: none;
+  border-radius: 999px;
+  padding: 0.6rem 1.4rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.filter-chip.active {
+  background: #1a3d7c;
+  color: #ffffff;
+  box-shadow: 0 10px 20px rgba(26, 61, 124, 0.25);
+}
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.explore-card header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.cluster-tag {
+  background: #eaf2ff;
+  color: #1a3d7c;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.explore-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1.2rem 0;
+  color: #4c5c7d;
+  font-weight: 500;
+}
+
+.explore-skills {
+  margin-bottom: 1.2rem;
+}
+
+.explore-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.primary-link,
+.outline-link {
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.primary-link {
+  color: #1a3d7c;
+}
+
+.primary-link:hover {
+  color: #0f2550;
+}
+
+.outline-link {
+  color: #4c5c7d;
+}
+
+.outline-link:hover {
+  color: #1a3d7c;
+}
+
+.explore-empty {
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .explore-page {
+    padding: 3rem 1.5rem;
+  }
+
+  .explore-hero {
+    padding: 2.5rem;
+  }
+
+  .explore-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
