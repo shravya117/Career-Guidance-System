@@ -1,7 +1,7 @@
 
-# Career Compass
+# Career Guidance System
 
-Career Compass is a full-stack career guidance platform that blends a rich React interface with an Express API. Learners can explore curated role roadmaps, complete quick personality check-ins, and step inside augmented reality previews of different career paths.
+Career guidance system is a full-stack career guidance platform that blends a rich React interface with an Express API. Learners can explore curated role roadmaps, complete quick personality check-ins, and step inside augmented reality previews of different career paths.
 
 ## Features
 
