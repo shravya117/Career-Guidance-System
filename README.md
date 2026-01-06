@@ -1,3 +1,4 @@
+
 # Career Compass
 
 Career Compass is a full-stack career guidance platform that blends a rich React interface with an Express API. Learners can explore curated role roadmaps, complete quick personality check-ins, and step inside augmented reality previews of different career paths.
@@ -102,3 +103,5 @@ Bundle artifacts are placed in the `build/` directory and can be served by any s
 - Use environment-specific `.env` files or runtime secrets injection.
 - Consider proxying API requests through the frontend dev server (`setupProxy.js`) or configure CORS as needed.
 - For production, replace the temporary mock responses in the Express server with real MongoDB-backed controllers once the database connection is stable.
+# Career-Guidance-System
+ a89f4328cdbde0db5e620db6198a103f82b8c1c8
